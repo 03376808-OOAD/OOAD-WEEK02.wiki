@@ -30,4 +30,27 @@
 คลาสต้นแบบ | Base class|Super class<br>Parent class 
 คลาสที่สืบทอด | Derived class|Subclass<br>Child class 
 
- 
+ ## Modularity
+* Modularity packages abstractions into discrete units.
+ * Classes
+ * Packages
+ * Domains
+
+## Strong Typing
+* Strong typing prevents mixing of abstractions
+
+## Concurrency
+* Concurrency allows different objects to act at the same time.
+
+## Persistence
+
+* Persistence ช่วยให้เราสามารถเก็บ Object ทั้งก้อนไว้ใน media ต่างๆ เช่น hard disk เพื่อนำมาใช้ในได้อนาคต
+* ถ้า base class มีความสามารถนี้แล้ว จะทำให้ derived class มีความสามารถตามไปด้วย
+* เรียกอีกอย่างว่า Object serialization
+
+
+
+
+
+
+
